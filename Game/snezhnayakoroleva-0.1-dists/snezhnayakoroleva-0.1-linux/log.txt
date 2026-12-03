@@ -1,0 +1,51 @@
+2026-12-03 18:45:45 UTC
+Linux-7.3.7-2-cachyos-x86_64-with-glibc2.44
+Ren'Py 8.6.2.26112614
+
+snezhnayakoroleva
+0.1
+Built at 2026-12-03 18:45:10 UTC
+
+Early init took 70 ms
+Loading error handling took 26 ms
+Loading script took 66 ms
+Loading save slot metadata took 16 ms
+Loading persistent took 0 ms
+Set script version to: (8, 6, 2)
+Running init code took 38 ms
+Loading analysis data took 4 ms
+Analyze and compile ATL took 2 ms
+Reloading save slot metadata took 1 ms
+Dump and make backups took 0 ms
+Cleaning cache took 0 ms
+Making clean stores took 0 ms
+Initial gc took 46 ms
+Creating interface object took 0 ms
+Init translation took 0 ms
+Cleaning stores took 0 ms
+Load screen analysis took 0 ms
+Analyze screens took 11 ms
+Save screen analysis took 11 ms
+Save pyanalysis took 0 ms
+Save bytecode took 0 ms
+Running _start took 1 ms
+Interface start took 272 ms
+
+Initializing gl2 renderer:
+primary display bounds: (1920, 0, 1920, 1080)
+swap interval: 1 frames
+Requesting OpenGL 3.3.
+Windowed mode.
+Vendor: 'AMD'
+Renderer: 'AMD Radeon RX 7600 (radeonsi, navi33, ACO, DRM 3.64, 7.3.7-2-cachyos)'
+Version: '4.6 (Compatibility Profile) Mesa 26.3.1-arch3.5'
+Shading language version: '4.60'
+Display Info: <Info({'bitsize': 32, 'bytesize': 4, 'masks': (16711680, 65280, 255, 0), 'shifts': (16, 8, 0, 0), 'losses': (0, 0, 0, 8), 'current_w': 1920, 'current_h': 1080, 'refresh_rate': 74.97000122070312, 'hw': False, 'wm': True, 'video_mem': 268435456, 'blit_hw': False, 'blit_hw_CC': False, 'blit_hw_A': False, 'blit_sw': False, 'blit_sw_CC': False, 'blit_sw_A': False})>
+Emitting shaders as GLSL 330.
+Screen sizes: virtual=(1920, 1080) physical=(1739, 978) drawable=(1739, 978)
+Maximum texture size: 4096x4096
+controller: '030005ff6d0400001dc2000014400000' 'Logitech F310' True
+Cleaning stores took 0 ms
+Load screen analysis took 10 ms
+Analyze screens took 0 ms
+Running _start took 1 ms
