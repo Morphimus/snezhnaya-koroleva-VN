@@ -2,7 +2,9 @@
 This is the repo for our visual novel.
 
 Here's what the folders are for:
+
   Assets: Any files we make for the game, from planning files, design sketches, to sprites, WIPs, etc. Files here will be COPIED over to the proper directories within the Game folder when we need them. This space is just for dumping all the things we make until then.
+
   Game: The actual files Ren'Py will use to compile the game go in here.
     Builds of various versions of the game will be exported into the Game folder.
 
