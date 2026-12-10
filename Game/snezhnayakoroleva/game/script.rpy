@@ -9,6 +9,7 @@ label testing:
     k "Placeholder text."
     g "Yes, placeholder text!"
     "This is narrator text also."
+    jump start
 
 label intro:
     "In a certain country.{w} In a certain town.{w} In a certain era..."
@@ -17,7 +18,7 @@ label intro:
     "Between the balconies of two certain houses lied a sturdy board upon which the two families had placed a small garden of herbs, vegetables, and the most beautiful roses in town."
     "Every day in the warm months the two children, Kai and Gerda, one from each house, would meet in the garden."
     "They tended and cared for their roses with love, care, and nothing but goodness in their hearts. And the roses grew strong basking in the warmth of the children's friendship."
-    k "Gerda, you have been so kind to the roses. Thanks to your kindness and care they have become so very beautiful!"
+    k "Gerda, you have been so kind watering the roses and pruning them. Thanks to your kindness and care they have become so very beautiful!"
     g "Kai, do not discount your reading of so many gardening books without which we could never grow such sweet smelling flowers!"
     "In winter months, the children would often heat up pennies on the stove and press them to the frosted-over windows to melt a little peep hole of clear glass they could peek their eyes thru to see each other."
     "One day in late winter when snow was storming all around, Kai had been visiting Gerda's home when the doors were snowwed shut."
@@ -29,7 +30,7 @@ label intro:
     k "Ha! Why not let her? If she comes in here, I'll melt her on the stove!"
     g "Oh Kai..."
     "The Snow Queen had heard Kai's taunt.{w} She did not like what she heard."
-    "Kai peeped thru the glass and suddenly saw a face made of pure ice! She was hauntingly beautiful like a greco roman sculpture."
+    "Kai peeped thru the glass and suddenly saw a face made of pure ice! She was hauntingly beautiful like a masterful sculpture."
     k "Gah!"
     "Kai stumbled back and the window blew open. The rough wind rushed inside the house carrying snowflakes, those most loyal subjects of the Snow Queen, curling and swirling all around the children."
     g "Close it! Close it!"
@@ -68,7 +69,8 @@ label intro:
     k "Woah!!!"
     "The sleigh quickly wove thru the streets, going faster and faster. It soon left the town, over the frozen river, and ran out into the snowy field."
     "Where the sleigh rode off to, no one knew."
-    show black with dissolve
+    window hide
+    show black with Dissolve(3.0)
 
 label spring1:
     "To be continued."
